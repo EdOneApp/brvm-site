@@ -628,3 +628,6 @@ a,button,input,select{touch-action:manipulation}
   body.nav-open .kb{display:none}
 }
 @media (max-width:1080px){body.nav-open{overflow:visible;overflow-x:clip}}
+/* Menu fermé : ses sous-menus ne doivent pas rester cliquables (ils interceptaient les clics) */
+@media (max-width:1080px){.nav-drop{visibility:inherit!important;opacity:1}.nav:not(:is(body.nav-open .nav)){pointer-events:none}body.nav-open .nav{pointer-events:auto}}
+.credit-line{flex-direction:row-reverse;justify-content:flex-end;gap:28px}
