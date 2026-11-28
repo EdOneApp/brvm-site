@@ -15,7 +15,7 @@
  */
 
 (function () {
-  const CACHE_KEY = "brvm_history_cache_v1";
+  const CACHE_KEY = "xofa_history_cache_v2";
   const CACHE_TTL_MS = 10 * 60 * 1000; // 10 min : évite de re-frapper l'API à chaque navigation
 
   function driveFileUrl(fileId, apiKey) {
@@ -64,6 +64,75 @@
     return out;
   }
 
+
+  // Le robot tourne aussi le week-end et les jours fériés : il réécrit alors
+  // la dernière séance connue sous une nouvelle date. On ne garde que les
+  // vraies séances (lundi à vendredi, et un point différent du précédent),
+  // pour que graphiques, performances et tendances ne soient pas faussés.
+  function isWeekend(iso) {
+    const d = new Date(iso + "T12:00:00Z").getUTCDay();
+    return d === 0 || d === 6;
+  }
+  function samePoint(a, b) {
+    if (!a || !b) return false;
+    const keys = ["cours", "cloture", "variation", "volTitres", "volValeur", "couponCouru"];
+    return keys.every(k => a[k] === b[k]);
+  }
+  // Dates sans séance : week-ends, et jours où AUCUNE action n'a bougé par
+  // rapport au point précédent (jour férié réécrit à l'identique par le robot).
+  function nonSessionDates(actions) {
+    const total = {}, dup = {};
+    Object.values(actions).forEach(s => {
+      s.history.forEach((pt, i) => {
+        total[pt.date] = (total[pt.date] || 0) + 1;
+        if (samePoint(s.history[i - 1], pt)) dup[pt.date] = (dup[pt.date] || 0) + 1;
+      });
+    });
+    const skip = new Set();
+    Object.keys(total).forEach(d => {
+      if (isWeekend(d) || (dup[d] && dup[d] === total[d])) skip.add(d);
+    });
+    return skip;
+  }
+  function cleanSeries(series, skip) {
+    Object.values(series).forEach(s => {
+      const out = s.history.filter(pt => !skip.has(pt.date));
+      s.history = out.length ? out : s.history.slice(-1);
+    });
+    return series;
+  }
+
+  // Agrégats du marché recalculés à partir des données réelles du dernier
+  // point de chaque action (et non de l'instantané embarqué d'août).
+  function computeMarket(actions, obligations, fallback) {
+    const list = Object.values(actions);
+    const latestDate = list.reduce((m, a) => {
+      const d = a.history.length ? a.history[a.history.length - 1].date : null;
+      return d && d > m ? d : m;
+    }, "");
+    let cap = 0, capPrev = 0, valeur = 0, n = 0, up = 0, down = 0, flat = 0;
+    list.forEach(a => {
+      const h = a.history, last = h[h.length - 1];
+      if (!last) return;
+      n++;
+      cap += last.capGlob || 0;
+      valeur += last.volValeur || 0;
+      const v = last.variation || 0;
+      if (v > 0) up++; else if (v < 0) down++; else flat++;
+      const prev = h[h.length - 2];
+      capPrev += prev ? (prev.capGlob || 0) : (last.capGlob || 0) / (1 + v / 100);
+    });
+    return {
+      ...fallback,
+      date: latestDate || fallback.date,
+      capitalisationActions: cap || fallback.capitalisationActions,
+      valeurTransactions: valeur || fallback.valeurTransactions,
+      nombreSocietes: list.length,
+      variationCapVeille: capPrev ? ((cap / capPrev) - 1) * 100 : fallback.variationCapVeille,
+      breadth: { up, down, flat }
+    };
+  }
+
   async function load() {
     const cfg = window.BRVM_CONFIG || {};
     const seed = window.BRVM_SEED;
@@ -74,6 +143,7 @@
 
     if (!configured) {
       const result = { ...seed, source: "seed" };
+      result.market = computeMarket(result.actions, result.obligations, seed.market);
       writeCache(result);
       return result;
     }
@@ -85,9 +155,11 @@
         fetchDriveJson(cfg.FILE_ID_INDICES, cfg.DRIVE_API_KEY)
       ]);
 
-      const mergedActions = mergeSeries(actionsDoc && actionsDoc.series, seed.actions);
-      const mergedObligations = mergeSeries(obligationsDoc && obligationsDoc.series, seed.obligations);
-      const mergedIndices = mergeSeries(indicesDoc && indicesDoc.series, seed.indices);
+      const rawActions = mergeSeries(actionsDoc && actionsDoc.series, seed.actions);
+      const skip = nonSessionDates(rawActions);
+      const mergedActions = cleanSeries(rawActions, skip);
+      const mergedObligations = cleanSeries(mergeSeries(obligationsDoc && obligationsDoc.series, seed.obligations), skip);
+      const mergedIndices = cleanSeries(mergeSeries(indicesDoc && indicesDoc.series, seed.indices), skip);
 
       // La date/heure affichées dans le bandeau "MAJ" doivent refléter le
       // dernier point réellement présent dans l'historique fusionné, pas
@@ -111,13 +183,14 @@
         // scrape embarqué dans data-seed.js : le scraper ne les republie pas
         // encore sur Drive. Voir scripts/scrape_brvm.py (`market_raw`) pour
         // les y ajouter si besoin.
-        market: { ...seed.market, date: latestDate, heure }
+        market: { ...computeMarket(mergedActions, mergedObligations, seed.market), date: latestDate, heure }
       };
       writeCache(result);
       return result;
     } catch (err) {
       console.warn("[BRVM] Impossible de charger l'historique Drive, repli sur les données du jour.", err);
       const result = { ...seed, source: "seed", driveError: String(err) };
+      result.market = computeMarket(result.actions, result.obligations, seed.market);
       writeCache(result);
       return result;
     }
