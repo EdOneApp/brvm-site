@@ -23,7 +23,7 @@ export default function Footer() {
         </div>
         <div className="credit-line">
           <span>© {new Date().getFullYear()} Xofa · Données publiques de la BRVM</span>
-          <a className="me" href="https://guedegbe.com" target="_blank" rel="noopener" data-cursor="Portfolio">Réalisé par <b>Daniel Guedegbe</b> ↗</a>
+          <a className="me" href="https://guedegbe.com" data-cursor="Portfolio">Réalisé par <b>Daniel Guedegbe</b> ↗</a>
         </div>
       </div>
     </footer>
