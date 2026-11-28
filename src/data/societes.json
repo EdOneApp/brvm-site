@@ -1,0 +1,363 @@
+{
+ "ABJC": {
+  "pays": "Côte d'Ivoire",
+  "secteur": "Consommation discrétionnaire",
+  "activite": "Restauration aérienne (catering) à l'aéroport d'Abidjan",
+  "introduction": "31/03/2000",
+  "fiche": "https://www.brvm.org/fr/emetteurs/societes-cotees/servair-abidjan"
+ },
+ "BBGC": {
+  "pays": "Côte d'Ivoire",
+  "secteur": "Services financiers",
+  "activite": "Banque commerciale"
+ },
+ "BICB": {
+  "pays": "Bénin",
+  "secteur": "Services financiers",
+  "activite": "Banque commerciale"
+ },
+ "BICC": {
+  "pays": "Côte d'Ivoire",
+  "secteur": "Services financiers",
+  "activite": "Banque commerciale",
+  "introduction": "16/09/1998",
+  "site": "https://www.bicici.com",
+  "fiche": "https://www.brvm.org/fr/emetteurs/societes-cotees/banque-internationale-pour-le-commerce-et-lindustrie-de-cote-divoire",
+  "nomComplet": "Banque Internationale pour le Commerce et l'Industrie de Côte d'Ivoire"
+ },
+ "BNBC": {
+  "pays": "Côte d'Ivoire",
+  "secteur": "Consommation discrétionnaire",
+  "activite": "Distribution de quincaillerie et de matériaux",
+  "introduction": "16/09/1998",
+  "site": "https://www.bernabeafrique.com",
+  "fiche": "https://www.brvm.org/fr/emetteurs/societes-cotees/bernabe"
+ },
+ "BOAB": {
+  "pays": "Bénin",
+  "secteur": "Services financiers",
+  "activite": "Banque commerciale, réseau Bank of Africa",
+  "introduction": "17/11/2000",
+  "fiche": "https://www.brvm.org/fr/emetteurs/societes-cotees/bank-africa-benin"
+ },
+ "BOABF": {
+  "pays": "Burkina Faso",
+  "secteur": "Services financiers",
+  "activite": "Banque commerciale, réseau Bank of Africa",
+  "introduction": "30/12/2010",
+  "site": "https://www.boaburkinafaso.com",
+  "fiche": "https://www.brvm.org/fr/emetteurs/societes-cotees/bank-africa-burkina-faso"
+ },
+ "BOAC": {
+  "pays": "Côte d'Ivoire",
+  "secteur": "Services financiers",
+  "activite": "Banque commerciale, réseau Bank of Africa",
+  "site": "https://www.boacoteivoire.com",
+  "fiche": "https://www.brvm.org/fr/emetteurs/societes-cotees/bank-africa-cote-divoire"
+ },
+ "BOAM": {
+  "pays": "Mali",
+  "secteur": "Services financiers",
+  "activite": "Banque commerciale, réseau Bank of Africa",
+  "introduction": "31/05/2016",
+  "site": "https://www.boamali.com",
+  "fiche": "https://www.brvm.org/fr/emetteurs/societes-cotees/bank-africa-mali"
+ },
+ "BOAN": {
+  "pays": "Niger",
+  "secteur": "Services financiers",
+  "activite": "Banque commerciale, réseau Bank of Africa",
+  "site": "https://www.boaniger.com",
+  "fiche": "https://www.brvm.org/fr/emetteurs/societes-cotees/bank-africa-niger"
+ },
+ "BOAS": {
+  "pays": "Sénégal",
+  "secteur": "Services financiers",
+  "activite": "Banque commerciale, réseau Bank of Africa",
+  "introduction": "09/12/2014",
+  "site": "https://www.boasenegal.com",
+  "fiche": "https://www.brvm.org/fr/emetteurs/societes-cotees/bank-africa-senegal"
+ },
+ "CABC": {
+  "pays": "Côte d'Ivoire",
+  "secteur": "Industriels",
+  "activite": "Fabrication de câbles électriques",
+  "introduction": "16/09/1998",
+  "fiche": "https://www.brvm.org/fr/emetteurs/societes-cotees/societe-ivoirienne-de-cables-sicable",
+  "nomComplet": "Société Ivoirienne de Câbles (Sicable)"
+ },
+ "CBIBF": {
+  "pays": "Burkina Faso",
+  "secteur": "Services financiers",
+  "activite": "Banque commerciale",
+  "site": "https://burkina.coris.bank",
+  "fiche": "https://www.brvm.org/fr/emetteurs/societes-cotees/coris-bank-international"
+ },
+ "CFAC": {
+  "pays": "Côte d'Ivoire",
+  "secteur": "Consommation discrétionnaire",
+  "activite": "Distribution automobile",
+  "fiche": "https://www.brvm.org/fr/emetteurs/societes-cotees/compagnie-francaise-de-lafrique-occidentale-en-cote-divoire-cfao-ci"
+ },
+ "CIEC": {
+  "pays": "Côte d'Ivoire",
+  "secteur": "Services publics",
+  "activite": "Distribution d'électricité",
+  "introduction": "16/09/1998",
+  "site": "https://www.cie.ci",
+  "fiche": "https://www.brvm.org/fr/emetteurs/societes-cotees/compagnie-ivoirienne-delectricite-cie-ci",
+  "nomComplet": "Compagnie Ivoirienne d'Électricité"
+ },
+ "ECOC": {
+  "pays": "Côte d'Ivoire",
+  "secteur": "Services financiers",
+  "activite": "Banque commerciale, réseau Ecobank",
+  "site": "https://www.ecobank.com",
+  "fiche": "https://www.brvm.org/fr/emetteurs/societes-cotees/ecobank-ci"
+ },
+ "ETIT": {
+  "pays": "Togo",
+  "secteur": "Services financiers",
+  "activite": "Holding du groupe bancaire panafricain Ecobank",
+  "introduction": "11/09/2006",
+  "site": "https://www.ecobank.com",
+  "fiche": "https://www.brvm.org/fr/emetteurs/societes-cotees/ecobank-transnational-incorporated-eti"
+ },
+ "FTSC": {
+  "pays": "Côte d'Ivoire",
+  "secteur": "Industriels",
+  "activite": "Fabrication d'emballages en fibres",
+  "site": "https://www.filtisac.com",
+  "fiche": "https://www.brvm.org/fr/emetteurs/societes-cotees/filature-tissage-sacs-de-cote-divoire-filtisac",
+  "nomComplet": "Filature, Tissage, Sacs de Côte d'Ivoire (Filtisac)"
+ },
+ "LNBB": {
+  "pays": "Bénin",
+  "secteur": "Consommation discrétionnaire",
+  "activite": "Jeux de hasard et loterie"
+ },
+ "NEIC": {
+  "pays": "Côte d'Ivoire",
+  "secteur": "Consommation discrétionnaire",
+  "activite": "Édition et distribution de livres",
+  "introduction": "14/04/2000",
+  "fiche": "https://www.brvm.org/fr/emetteurs/societes-cotees/nouvelles-editions-ivoiriennes-centre-deditions-et-de-diffussion",
+  "nomComplet": "Nouvelles Éditions Ivoiriennes, Centre d'Édition et de Diffusion"
+ },
+ "NSBC": {
+  "pays": "Côte d'Ivoire",
+  "secteur": "Services financiers",
+  "activite": "Banque commerciale",
+  "site": "https://www.nsiabanque.ci",
+  "fiche": "https://www.brvm.org/fr/emetteurs/societes-cotees/nsia-banque-ci"
+ },
+ "NTLC": {
+  "pays": "Côte d'Ivoire",
+  "secteur": "Consommation de base",
+  "activite": "Agroalimentaire",
+  "introduction": "16/09/1998",
+  "fiche": "https://www.brvm.org/fr/emetteurs/societes-cotees/nestle-cote-divoire"
+ },
+ "ONTBF": {
+  "pays": "Burkina Faso",
+  "secteur": "Télécommunications",
+  "activite": "Opérateur de télécommunications",
+  "site": "https://www.moov-africa.bf",
+  "fiche": "https://www.brvm.org/fr/emetteurs/societes-cotees/moov-africa-burkina-faso",
+  "nomComplet": "Onatel (Moov Africa Burkina Faso)"
+ },
+ "ORAC": {
+  "pays": "Côte d'Ivoire",
+  "secteur": "Télécommunications",
+  "activite": "Opérateur de télécommunications"
+ },
+ "ORGT": {
+  "pays": "Togo",
+  "secteur": "Services financiers",
+  "activite": "Holding bancaire (réseau Orabank)",
+  "site": "https://www.orabank.net",
+  "fiche": "https://www.brvm.org/fr/emetteurs/societes-cotees/oragroup-sa"
+ },
+ "PALC": {
+  "pays": "Côte d'Ivoire",
+  "secteur": "Consommation de base",
+  "activite": "Production d'huile de palme",
+  "introduction": "18/10/1999",
+  "fiche": "https://www.brvm.org/fr/emetteurs/societes-cotees/palm-cote-divoire-palmci",
+  "nomComplet": "Palm Côte d'Ivoire (Palmci)"
+ },
+ "PRSC": {
+  "pays": "Côte d'Ivoire",
+  "secteur": "Consommation discrétionnaire",
+  "activite": "Distribution de véhicules et d'engins",
+  "introduction": "16/09/1998",
+  "site": "https://www.tractafrictmc-ci.com",
+  "fiche": "https://www.brvm.org/fr/emetteurs/societes-cotees/tractafric-motors-cote-divoire"
+ },
+ "SAFC": {
+  "pays": "Côte d'Ivoire",
+  "secteur": "Services financiers",
+  "activite": "Crédit-bail et financement automobile",
+  "introduction": "16/09/1998",
+  "fiche": "https://www.brvm.org/fr/emetteurs/societes-cotees/societe-africaine-de-credit-automobile-de-cote-divoire-safca",
+  "nomComplet": "Société Africaine de Crédit Automobile (SAFCA)"
+ },
+ "SCRC": {
+  "pays": "Côte d'Ivoire",
+  "secteur": "Consommation de base",
+  "activite": "Production de sucre",
+  "site": "https://www.groupesifca.com",
+  "fiche": "https://www.brvm.org/fr/emetteurs/societes-cotees/sucrivoire"
+ },
+ "SDCC": {
+  "pays": "Côte d'Ivoire",
+  "secteur": "Services publics",
+  "activite": "Distribution d'eau potable",
+  "introduction": "16/09/1998",
+  "site": "https://www.sodeci.ci",
+  "fiche": "https://www.brvm.org/fr/emetteurs/societes-cotees/societe-de-distribution-deau-de-cote-divoire-sodeci",
+  "nomComplet": "Société de Distribution d'Eau de Côte d'Ivoire (SODECI)"
+ },
+ "SDSC": {
+  "pays": "Côte d'Ivoire",
+  "secteur": "Industriels",
+  "activite": "Logistique et transport",
+  "introduction": "16/09/1998",
+  "fiche": "https://www.brvm.org/fr/emetteurs/societes-cotees/africa-global-logistics-agl-cote-divoire",
+  "nomComplet": "Africa Global Logistics Côte d'Ivoire"
+ },
+ "SEMC": {
+  "pays": "Côte d'Ivoire",
+  "secteur": "Industriels",
+  "activite": "Fabrication d'emballages métalliques",
+  "fiche": "https://www.brvm.org/fr/emetteurs/societes-cotees/societe-ivoirienne-demballage-metallique-crown-siem"
+ },
+ "SGBC": {
+  "pays": "Côte d'Ivoire",
+  "secteur": "Services financiers",
+  "activite": "Banque commerciale",
+  "introduction": "16/09/1998",
+  "site": "https://www.societegenerale.ci",
+  "fiche": "https://www.brvm.org/fr/emetteurs/societes-cotees/societe-generale-cote-divoire-sgci"
+ },
+ "SHEC": {
+  "pays": "Côte d'Ivoire",
+  "secteur": "Énergie",
+  "activite": "Distribution de carburants et lubrifiants",
+  "introduction": "16/09/1998",
+  "site": "https://www.vivoenergy.com",
+  "fiche": "https://www.brvm.org/fr/emetteurs/societes-cotees/vivo-energy-cote-divoire"
+ },
+ "SIBC": {
+  "pays": "Côte d'Ivoire",
+  "secteur": "Services financiers",
+  "activite": "Banque commerciale"
+ },
+ "SICC": {
+  "pays": "Côte d'Ivoire",
+  "secteur": "Consommation de base",
+  "activite": "Transformation de la noix de coco",
+  "introduction": "16/09/1998",
+  "fiche": "https://www.brvm.org/fr/emetteurs/societes-cotees/societe-ivoirienne-de-coco-rape-sicor-0",
+  "nomComplet": "Société Ivoirienne de Coco Râpé (SICOR)"
+ },
+ "SIVC": {
+  "pays": "Côte d'Ivoire",
+  "secteur": "Industriels",
+  "activite": "Gaz industriels et médicaux",
+  "introduction": "19/04/1999",
+  "site": "https://www.erium.com",
+  "fiche": "https://www.brvm.org/fr/emetteurs/societes-cotees/erium-cote-divoire"
+ },
+ "SLBC": {
+  "pays": "Côte d'Ivoire",
+  "secteur": "Consommation de base",
+  "activite": "Brasserie et boissons",
+  "introduction": "16/09/1998",
+  "site": "https://www.solibra.ci",
+  "fiche": "https://www.brvm.org/fr/emetteurs/societes-cotees/societe-de-limonaderies-et-brasseries-dafrique-solibra",
+  "nomComplet": "Société de Limonaderies et Brasseries d'Afrique (Solibra)"
+ },
+ "SMBC": {
+  "pays": "Côte d'Ivoire",
+  "secteur": "Énergie",
+  "activite": "Production de bitumes",
+  "introduction": "16/09/1998",
+  "site": "https://www.smb.ci",
+  "fiche": "https://www.brvm.org/fr/emetteurs/societes-cotees/societe-multinationale-de-bitume-de-cote-divoire-smb",
+  "nomComplet": "Société Multinationale de Bitumes (SMB)"
+ },
+ "SNTS": {
+  "pays": "Sénégal",
+  "secteur": "Télécommunications",
+  "activite": "Opérateur de télécommunications",
+  "introduction": "02/10/1998",
+  "site": "https://sonatel.sn",
+  "fiche": "https://www.brvm.org/fr/emetteurs/societes-cotees/societe-nationale-de-telecommunication-du-senegal-sonatel",
+  "nomComplet": "Société Nationale des Télécommunications du Sénégal (Sonatel)"
+ },
+ "SOGC": {
+  "pays": "Côte d'Ivoire",
+  "secteur": "Consommation de base",
+  "activite": "Caoutchouc naturel et huile de palme",
+  "introduction": "16/09/1998",
+  "site": "https://www.sogbci.com",
+  "fiche": "https://www.brvm.org/fr/emetteurs/societes-cotees/societe-des-caoutchoucs-de-grand-bereby-de-cote-divoire-sogb",
+  "nomComplet": "Société des Caoutchoucs de Grand-Béréby (SOGB)"
+ },
+ "SPHC": {
+  "pays": "Côte d'Ivoire",
+  "secteur": "Consommation de base",
+  "activite": "Caoutchouc naturel",
+  "introduction": "16/09/1998",
+  "fiche": "https://www.brvm.org/fr/emetteurs/societes-cotees/societe-africaine-de-plantation-dheveas-de-cote-divoire-saph",
+  "nomComplet": "Société Africaine de Plantations d'Hévéas (SAPH)"
+ },
+ "STAC": {
+  "pays": "Côte d'Ivoire",
+  "secteur": "Industriels",
+  "activite": "Bâtiment et travaux publics",
+  "introduction": "16/09/1998",
+  "fiche": "https://www.brvm.org/fr/emetteurs/societes-cotees/societe-detudes-et-de-travaux-pour-lafrique-de-louest-setao",
+  "nomComplet": "Société d'Études et de Travaux pour l'Afrique de l'Ouest (SETAO)"
+ },
+ "STBC": {
+  "pays": "Côte d'Ivoire",
+  "secteur": "Consommation de base",
+  "activite": "Fabrication de cigarettes",
+  "introduction": "16/09/1998",
+  "fiche": "https://www.brvm.org/fr/emetteurs/societes-cotees/societe-ivoirienne-des-tabacs-sitab",
+  "nomComplet": "Société Ivoirienne des Tabacs (SITAB)"
+ },
+ "TTLC": {
+  "pays": "Côte d'Ivoire",
+  "secteur": "Énergie",
+  "activite": "Distribution de produits pétroliers",
+  "introduction": "16/09/1998",
+  "site": "https://totalenergies.ci",
+  "fiche": "https://www.brvm.org/fr/emetteurs/societes-cotees/total-cote-divoire-total-cote-divoire"
+ },
+ "TTLS": {
+  "pays": "Sénégal",
+  "secteur": "Énergie",
+  "activite": "Distribution de produits pétroliers",
+  "introduction": "20/02/2015",
+  "site": "https://totalenergies.sn",
+  "fiche": "https://www.brvm.org/fr/emetteurs/societes-cotees/total-senegal-total-senegal"
+ },
+ "UNLC": {
+  "pays": "Côte d'Ivoire",
+  "secteur": "Consommation de base",
+  "activite": "Produits d'hygiène et de grande consommation",
+  "introduction": "16/09/1998",
+  "fiche": "https://www.brvm.org/fr/emetteurs/societes-cotees/huilerie-savonnerie-lipochimie-unilever"
+ },
+ "UNXC": {
+  "pays": "Côte d'Ivoire",
+  "secteur": "Consommation discrétionnaire",
+  "activite": "Fabrication de tissus imprimés (wax)",
+  "introduction": "16/09/1998",
+  "site": "https://www.uniwax.com",
+  "fiche": "https://www.brvm.org/fr/emetteurs/societes-cotees/uniwax"
+ }
+}

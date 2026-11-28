@@ -1,0 +1,465 @@
+{
+ "sgi": [
+  {
+   "nom": "Image finances Internationales",
+   "pays": "Burkina Faso",
+   "adresse": "Ouaga 2000, coté Est de la mosquée KANAZOE",
+   "bp": "05 BV 30130 Ouagadougou 05 - BF",
+   "tel": "+226 25 66 78 78 / +226 04 00 00 46",
+   "email": "contact@image-finance.com",
+   "site": "https://www.image-finance.com"
+  },
+  {
+   "nom": "SGI CORIS BOURSE S.A",
+   "pays": "Burkina Faso",
+   "adresse": "Burkina Faso Avenue Loudun Rue 05 – Secteur 04, Parcelle 08, Lot 04, Section 020",
+   "bp": "6585 Ouagadougou 01",
+   "tel": "(00226) 25 33 14 85",
+   "email": "corisbourse@coris-bourse.com",
+   "site": "https://www.coris-bourse.com"
+  },
+  {
+   "nom": "SGI SBIF",
+   "pays": "Burkina Faso",
+   "adresse": "Avenue John Kennedy, 01",
+   "bp": "53 94 Ouagadougou 01",
+   "tel": "(226) 25 33 04 91/92",
+   "email": "sbif@fasonet.bf",
+   "site": ""
+  },
+  {
+   "nom": "Société Africaine d'Ingénierie et d'Intermédiation Financières (SA2IF)",
+   "pays": "Burkina Faso",
+   "adresse": "Ouaga Kossyam 10010 Ouaga 2000, Extension sud non loin de Salitas",
+   "bp": "459 Ouaga",
+   "tel": "(226) 75 20 01 01 / 64 36 99 99",
+   "email": "sa2if@sa2if.com",
+   "site": ""
+  },
+  {
+   "nom": "Africaine de Gestion et d’Intermédiation (AGI)",
+   "pays": "Bénin",
+   "adresse": "Av. Jean Paul II, Carré 1269 Immeuble de l’Africaine des Assurances Face à la Direction de l’Emigration Immigration 01",
+   "bp": "8668 RP Cotonou",
+   "tel": "+229 21318733",
+   "email": "contact@sgi-agi.com",
+   "site": "https://www.sgi-agi.com"
+  },
+  {
+   "nom": "SGI AFRICABOURSE",
+   "pays": "Bénin",
+   "adresse": "Avenue Steinmetz en face de DHL ex- Air Gabon 01",
+   "bp": "6002 COTONOU BENIN",
+   "tel": "(229) 21 31 88 35/36",
+   "email": "africabourse@africabourse.com",
+   "site": "https://www.africabourse.com"
+  },
+  {
+   "nom": "SGI BENIN S.A",
+   "pays": "Bénin",
+   "adresse": "Carré 211 Saint Michel Immeuble SGI-BENIN",
+   "bp": "01 BP 4546 Cotonou",
+   "tel": "(229)21 31 15 41/71",
+   "email": "sgibenin@sgibenin.com",
+   "site": "https://www.sgibenin.com"
+  },
+  {
+   "nom": "SGI BIIC FINANCIAL SERVICES (BFS)",
+   "pays": "Bénin",
+   "adresse": "Boulevard St Michel",
+   "bp": "7700 COTONOU 01",
+   "tel": "(229) 21 32 48 75/76",
+   "email": "sgibfs@biic-financialservices.com",
+   "site": ""
+  },
+  {
+   "nom": "United Capital for Africa SA",
+   "pays": "Bénin",
+   "adresse": "Av. proche, rue en face de l’eglise Saint Michel allant vers Caboma, immeuble Comète lot 202 parcelle « d », Cotonou – BENIN",
+   "bp": "001 BP 8690 RP",
+   "tel": "(229) 21 31 00 21 / 61 18 18 00",
+   "email": "uca@ucasgi.com",
+   "site": "https://www.ucasgi.com"
+  },
+  {
+   "nom": "ATLANTIQUE FINANCE",
+   "pays": "Côte d'Ivoire",
+   "adresse": "15, Av. Joseph Anoma, Abidjan-Plateau, 10ème étage",
+   "bp": "04 BP 1036 Abidjan 04",
+   "tel": "27 20 31 21 21 / 27 20 31 21 23",
+   "email": "atlantiquefinance@banqueatlantique.net",
+   "site": "https://www.atlantiquefinance.net/"
+  },
+  {
+   "nom": "ATTIJARI SECURITIES WEST AFRICA",
+   "pays": "Côte d'Ivoire",
+   "adresse": "Rue Gourgas - Tour Immeuble Alpha 2000 3ème étage",
+   "bp": "1300 ABIDJAN",
+   "tel": "(225) 27 20 21 98 26 / 32",
+   "email": "aswa@sib.ci",
+   "site": "https://www.sib.ci"
+  },
+  {
+   "nom": "BOA CAPITAL SECURITIES",
+   "pays": "Côte d'Ivoire",
+   "adresse": "Plateau - Boulevard de la République, Avenue Crozet, Immeuble XL au 2ème étage.",
+   "bp": "01 BP 4854 Abidjan 01",
+   "tel": "(225) 27 20 30 21 22",
+   "email": "info@boacapital.com",
+   "site": "https://www.boacapital.com"
+  },
+  {
+   "nom": "BRIDGE SECURITIES",
+   "pays": "Côte d'Ivoire",
+   "adresse": "Immeuble THE ONE, Cocody 33, Rue de la Cannebière",
+   "bp": "01 BP 13002 Abidjan 01",
+   "tel": "(225) 05 85 74 98 98 / 05 74 80 80 31",
+   "email": "info@bridge-securities.com",
+   "site": "https://www.bridge-securities.com"
+  },
+  {
+   "nom": "BSIC CAPITAL SA",
+   "pays": "Côte d'Ivoire",
+   "adresse": "Avenue Noguès, Immeuble Broadway Center 3ème étage Plateau",
+   "bp": "01 BP 7032 Abidjan 01 Côte d'Ivoire",
+   "tel": "+225 27 20 31 71 11",
+   "email": "bsic.capital@bsicbank.com",
+   "site": "https://bsiccapital.com/"
+  },
+  {
+   "nom": "GEK CAPITAL",
+   "pays": "Côte d'Ivoire",
+   "adresse": "Abidjan, Cocody, Riviera Golf, Cité Riviera Beach, Villa Emeraude",
+   "bp": "17 BP 41 Abidjan 17",
+   "tel": "+225 27 22 22 43 60",
+   "email": "info@gekcapital.com",
+   "site": "https://www.gekcapital.com"
+  },
+  {
+   "nom": "MATHA SECURITIES",
+   "pays": "Côte d'Ivoire",
+   "adresse": "mmeuble TROPIQUE 3 – 3ème étage Boulevard de la République – Plateau 01 BP 10762 Abidjan 01 – Côte d’Ivoire",
+   "bp": "",
+   "tel": "+ 225 27 20 24 30 30",
+   "email": "",
+   "site": "https://mathasecurities.com/"
+  },
+  {
+   "nom": "NSIA FINANCE",
+   "pays": "Côte d'Ivoire",
+   "adresse": "8 et 10, Avenue Joseph Anoma, Tour BIAO 14ème étage",
+   "bp": "18 BP 2294 Abidjan 18",
+   "tel": "27 20 20 06 53",
+   "email": "nsiafinance@nsiafinance.com",
+   "site": "https://www.nsiafinance.com/"
+  },
+  {
+   "nom": "ORAGROUP SECURITIES",
+   "pays": "Côte d'Ivoire",
+   "adresse": "COCODY MERMOZ, RUE JEANNE GERVAIS, LOT 7B ET 8",
+   "bp": "08 BPM 701 ABIDJAN 08",
+   "tel": "(00225) 07 88 77 15 69",
+   "email": "contactOGS@orabank.net",
+   "site": "https://www.oragroupsecurities.net"
+  },
+  {
+   "nom": "SGI BICI BOURSE",
+   "pays": "Côte d'Ivoire",
+   "adresse": "1er étage de l'agence BICICI_AGHIEN, Cocody ll Plateau, Boulevard Latrille, Carrefour Duncan 01 BP 1298 Abidjan",
+   "bp": "1298 ABIDJAN",
+   "tel": "(225) 27 20 20 16 68",
+   "email": "bicibourse@africa.bnpparibas.com",
+   "site": ""
+  },
+  {
+   "nom": "SGI BNI FINANCES",
+   "pays": "Côte d'Ivoire",
+   "adresse": "Plateau, Avenue Delafosse prolongée, Immeuble Belle Rive, au 14ème étage",
+   "bp": "670 ABIDJAN 01",
+   "tel": "(225) 27 20 31 07 77",
+   "email": "bnifinances@bni.ci",
+   "site": ""
+  },
+  {
+   "nom": "SGI EDC Investment Corporation",
+   "pays": "Côte d'Ivoire",
+   "adresse": "Avenue Houdaille, 2ème étage Immeuble Ecobank, 01",
+   "bp": "4107 Abidjan 01",
+   "tel": "(225) 27 20 21 10 44",
+   "email": "eic@ecobank.com",
+   "site": ""
+  },
+  {
+   "nom": "SGI HUDSON & Cie",
+   "pays": "Côte d'Ivoire",
+   "adresse": "24 Boulevard Clozel, Avenue Lamblin, Immeuble Le 24, 4e étage, 18 BP 2294 Abidjan 18 COTE D'IVOIRE",
+   "bp": "2294 ABIDJAN 18",
+   "tel": "(225) 27 20 31 55 00",
+   "email": "info@hudson-cie.com",
+   "site": "http://www.hudson-cie.com"
+  },
+  {
+   "nom": "SGI MAC AFRICAN",
+   "pays": "Côte d'Ivoire",
+   "adresse": "COCODY Riviera M’BADON à 300 mètres de l’Ambassade de Chine",
+   "bp": "",
+   "tel": "(225) 07 68 311 125 / 27 22 46 28 92",
+   "email": "macafrican@macafrican.com",
+   "site": "https://www.macafricansgi.com"
+  },
+  {
+   "nom": "SGI PHOENIX CAPITAL MANAGEMENT",
+   "pays": "Côte d'Ivoire",
+   "adresse": "Cocody Riviera 4 Golf, Abidjan Face à l'annexe de l'Ambassade des USA (Ivoire Golf Club)",
+   "bp": "12686 Abidjan 12",
+   "tel": "(225) 27 22 59 85 80",
+   "email": "cms@phoenixafrica.com",
+   "site": "https://phoenixafricaholding.com/"
+  },
+  {
+   "nom": "SIRIUS CAPITAL",
+   "pays": "Côte d'Ivoire",
+   "adresse": "ABIDJAN – PLATEAU – CÔTE D’IVOIRE, Rue Jesse Owens Sis Immeuble Sciam",
+   "bp": "12916 Abidjan 01",
+   "tel": "(225) 27 20 24 24 65",
+   "email": "contact@sirius.ci",
+   "site": "https://www.sirius.ci"
+  },
+  {
+   "nom": "SOCIETE GENERALE CAPITAL SECURITIES WEST AFRICA",
+   "pays": "Côte d'Ivoire",
+   "adresse": "Bd Hassan II, Immeuble Ivoire Trade Center - Cocody - Abidjan",
+   "bp": "1355 ABIDJAN 01 T",
+   "tel": "(225) 27 20 20 12 65",
+   "email": "filiale.sogebourse@socgen.com",
+   "site": "https://societegenerale.africa/fr/des-services-sur-mesure/une-expertise-marches-financiers/gestion-intermediation/"
+  },
+  {
+   "nom": "Compagnie d’Ingénierie Financière et d’Assistance en Bourse",
+   "pays": "Mali",
+   "adresse": "Immeuble SANLAM 3ième étage, Boulevard du 22 Octobre 1946, Quartier du Fleuve, Bamako/Mali",
+   "bp": "",
+   "tel": "00223 20 23 50 20",
+   "email": "info@cifabourse.com",
+   "site": "https://www.cifabourse.com"
+  },
+  {
+   "nom": "GLOBAL CAPITAL",
+   "pays": "Mali",
+   "adresse": "Bamako ACl 2000 Rue 239 Parcelle 2355 1er étage",
+   "bp": "BP E3407",
+   "tel": "+ 223 44 90 59 74 / 44 90 59 75",
+   "email": "contact@sgiglobalcapital.com",
+   "site": "https://www.sgiglobalcapital.com"
+  },
+  {
+   "nom": "SGI MALI S.A",
+   "pays": "Mali",
+   "adresse": "lmmeuble Ali Baba (ABKll) 2ème Etage, Bureau 209-210",
+   "bp": "",
+   "tel": "(223) 20 29 41 19",
+   "email": "SGI@SGImali.com",
+   "site": ""
+  },
+  {
+   "nom": "SGI NIGER S.A",
+   "pays": "Niger",
+   "adresse": "258 B Rue du Grand Hôtel",
+   "bp": "10812 Niamey",
+   "tel": "(227) 20 73 78 18",
+   "email": "sginiger@sginiger.com",
+   "site": "https://www.sginiger.com"
+  },
+  {
+   "nom": "ABCO Bourse",
+   "pays": "Sénégal",
+   "adresse": "Résidence Moumtazz, Avenue Cheikh Anta Diop, Mermoz - Face 2ème Porte, DAKAR - SENEGAL",
+   "bp": "6956 Dakar – Etoile",
+   "tel": "(+221) 33 822 68 00",
+   "email": "contact@abcobourse.com",
+   "site": "https://www.abcobourse.com"
+  },
+  {
+   "nom": "EVEREST FINANCE",
+   "pays": "Sénégal",
+   "adresse": "Immeuble Platinum - 4ème étage, 18 Bd de la république",
+   "bp": "BP 11659",
+   "tel": "(221) 33 82 28 700",
+   "email": "all@everestfin.com",
+   "site": "https://www.everestfin.com"
+  },
+  {
+   "nom": "FINANCE GESTION INTERMEDIATION",
+   "pays": "Sénégal",
+   "adresse": "Point E, Immeuble EPI, 1er étage, Boulevard du Sud x Rue 1",
+   "bp": "BP 25672 Dakar, Sénégal",
+   "tel": "(+221) 33 867 60 42 / (221) 78 152 05 05",
+   "email": "contact@fgi-bourse.com",
+   "site": "https://www.fgi-bourse.com"
+  },
+  {
+   "nom": "Invictus Capital & Finance",
+   "pays": "Sénégal",
+   "adresse": "Immeuble El Hadji Rey TALL AMAR Lot N°46, 21 Av. Lamine Gueye x Dodds, 12ème étage",
+   "bp": "BP 15 498 Dakar, Sénégal",
+   "tel": "(221) 33 864 58 58 / (221) 33 820 02 25",
+   "email": "contact@invictuscapfin.com",
+   "site": "https://www.invictuscapfin.com"
+  },
+  {
+   "nom": "SGI CGF BOURSE",
+   "pays": "Sénégal",
+   "adresse": "Km 6, Av Cheick Anta Diop, Immeuble El Hadji Serigne Bassirou Mbacké",
+   "bp": "",
+   "tel": "(221) 33 864 97 97",
+   "email": "cgfbourse@cgfbourse.com",
+   "site": ""
+  },
+  {
+   "nom": "SGI IMPAXIS SECURITIES SA",
+   "pays": "Sénégal",
+   "adresse": "Sacré Cœur 3 Extension VDN n° 10 077",
+   "bp": "45545 DAKAR Sénégal",
+   "tel": "(221) 33 869 31 40/47",
+   "email": "Impaxis.securities@impaxis-securities.com",
+   "site": ""
+  },
+  {
+   "nom": "SGI TOGO S.A",
+   "pays": "Togo",
+   "adresse": "PLACE VAN VOLLENHOVEN, UTB Centrale 3ème Etage",
+   "bp": "2312 LOME",
+   "tel": "(228) 22 22 31 45",
+   "email": "sgiI-togo@ids.tg",
+   "site": ""
+  }
+ ],
+ "sgo": [
+  {
+   "nom": "AFRICA ASSET MANAGEMENT",
+   "pays": "Burkina Faso",
+   "adresse": "Avenue du Président A.Sangoule LAMIZANA, Immeuble C.G.P.",
+   "bp": "01 BP 5394 Ouagadougou 01",
+   "tel": "50 33 04 91/92",
+   "email": "africam@sbifbourse.bf",
+   "site": "https://www.sbifbourse.bf/africam-qui-somme-nous"
+  },
+  {
+   "nom": "CORIS ASSET MANAGEMENT",
+   "pays": "Burkina Faso",
+   "adresse": "1474 Avenue du Dr Kwamé N’krumah 01",
+   "bp": "BP : 6585 Ouagadougou 01",
+   "tel": "25 50 59 71",
+   "email": "contact@coris-asset.com",
+   "site": "https://www.coris-asset.com/"
+  },
+  {
+   "nom": "AFRICABOURSE ASSET MANAGEMENT S.A",
+   "pays": "Bénin",
+   "adresse": "FIDJROSSE carré n°18358 au lotissement 1749, parcelle K",
+   "bp": "01 BP 60002 Cotonou BENIN",
+   "tel": "+229 21 60 40 25",
+   "email": "contact@africabourse-am.com",
+   "site": "http://www.africabourse-am.com"
+  },
+  {
+   "nom": "AFRICAINE DE GESTION D’ACTIFS S.A.",
+   "pays": "Bénin",
+   "adresse": "Immeuble de l’Africaine des Assurances, 8ème étage, C/1269",
+   "bp": "01 BP 8668 Cotonou 04",
+   "tel": "+229 01 41 67 00 00",
+   "email": "contact@sgo-aga.net",
+   "site": "https://aga-funds.com/"
+  },
+  {
+   "nom": "SAPHIR ASSET MANAGEMENT",
+   "pays": "Bénin",
+   "adresse": "Rue du Gouverneur Gal Félix EBOUE R. 5.160",
+   "bp": "01 B.P. 4546",
+   "tel": "21 31 15 41/66 18 01 74",
+   "email": "contact@saphiram.com",
+   "site": "https://saphiram.com/"
+  },
+  {
+   "nom": "SOAGA S.A",
+   "pays": "Bénin",
+   "adresse": "232, Avenue Jean-Paul II lot n°87 Villa n°3",
+   "bp": "",
+   "tel": "(229) 21 31 88 14/15",
+   "email": "",
+   "site": ""
+  },
+  {
+   "nom": "BNI GESTION",
+   "pays": "Côte d'Ivoire",
+   "adresse": "Avenue Lamblin Prolongée, immeuble belle rive 14 e étage - 01 BP 670 Abidjan 01",
+   "bp": "",
+   "tel": "(225) 27 20 31 22 71/72",
+   "email": "",
+   "site": ""
+  },
+  {
+   "nom": "ECOBANK ASSET MANAGEMENT",
+   "pays": "Côte d'Ivoire",
+   "adresse": "",
+   "bp": "",
+   "tel": "(225) 27 20 22 26 68",
+   "email": "",
+   "site": ""
+  },
+  {
+   "nom": "ENKO CAPITAL WEST AFRICA",
+   "pays": "Côte d'Ivoire",
+   "adresse": "Abidjan, Plateau, 18 Avenue Docteur Crozet, Immeuble AZUR, 8ème étage, Porte A",
+   "bp": "",
+   "tel": "27 21 38 91 80",
+   "email": "regine.nguessan@enkocapital.com",
+   "site": "http://www.enkocapital.com"
+  },
+  {
+   "nom": "GLOBAL INVESTORS",
+   "pays": "Côte d'Ivoire",
+   "adresse": "01 BP 4132 - Abidjan 01 - CÔTE D’IVOIRE",
+   "bp": "",
+   "tel": "(225) 27 20 30 34 00",
+   "email": "",
+   "site": ""
+  },
+  {
+   "nom": "SOCIETE GENERALE CAPITAL ASSET MANAGEMENT WEST AFRICA",
+   "pays": "Côte d'Ivoire",
+   "adresse": "01 B.P. 1355 Abidjan 01",
+   "bp": "",
+   "tel": "(225) 27 20 20 12 67",
+   "email": "",
+   "site": ""
+  },
+  {
+   "nom": "BAOBAB ASSET MANAGEMENT",
+   "pays": "Sénégal",
+   "adresse": "Immeuble EPI, Boulevard du Sud x Rue 1 point E - Dakar (Sénégal)",
+   "bp": "",
+   "tel": "+221338018392",
+   "email": "contact@baobab-am.com",
+   "site": "http://www.baobab-am.com"
+  },
+  {
+   "nom": "BRM ASSET MANAGEMENT",
+   "pays": "Sénégal",
+   "adresse": "7 rue Aimé Césaire × Corniche , Villa Makaric , Fann Résidence",
+   "bp": "BP 45545",
+   "tel": "(221) 338639104",
+   "email": "impaxisam@impaxis-am.com",
+   "site": ""
+  },
+  {
+   "nom": "CGF GESTION",
+   "pays": "Sénégal",
+   "adresse": "12, Rue St Michel (ex Docteur Thèze)",
+   "bp": "",
+   "tel": "(221) 33 849 03 96",
+   "email": "",
+   "site": ""
+  }
+ ]
+}

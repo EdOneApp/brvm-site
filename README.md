@@ -1,32 +1,32 @@
 # Xofa
 
-Tableau de bord non-officiel de la Bourse Régionale des Valeurs Mobilières
-(BRVM) : actions, obligations, indices, fiches détaillées avec historique,
-lexique technique et sélection « bons plans » calculée automatiquement.
+Tableau de bord non officiel de la Bourse Régionale des Valeurs Mobilières
+(BRVM) : actions, obligations, indices, carte du marché, comparateur, fiches
+détaillées avec historique, « bons plans » calculés, simulateur, portefeuille
+personnel, et une partie pédagogique complète (débuter, ordres, OPCVM, SGI et
+SGO, histoire de la BRVM, bourses africaines, lexique), avec le robot Kauri.
 
-Site 100% statique (HTML/CSS/JS, aucun build), hébergeable gratuitement sur
-**GitHub Pages**. L'historique des cours est stocké sur **Google Drive** et
-alimenté chaque jour par un robot **GitHub Actions** gratuit.
+## Site (v2, Next.js)
 
-- Démo sans configuration : le site fonctionne dès la mise en ligne, avec
-  l'instantané du 26/08/2026 comme unique point de départ.
-- Historique complet : nécessite ~15 minutes de configuration ci-dessous.
+- Next.js 15 en export statique (`output: "export"`), publié sur GitHub Pages
+  par le workflow `.github/workflows/pages.yml` à chaque push sur `main`.
+- `npm install`, `npm run dev` (port 3210), `npm run build` (dossier `out/`).
+- Les données de marché sont lues dans le navigateur depuis les 3 fichiers
+  Google Drive (voir `src/lib/config.ts` et `src/lib/market.ts`), avec repli sur
+  l'instantané `src/data/seed.json` (généré par `npm run seed` depuis
+  `legacy/assets/data-seed.js`). La clé API est restreinte au domaine : en
+  local, Drive répond 403 et le site affiche l'instantané.
+- Contenus éditoriaux : `src/data/` (sociétés, profils, SGI/SGO, lexique,
+  chronologie, bourses africaines). Sources détaillées sur la page /sources.
+- L'ancienne version statique est conservée dans `legacy/` (retour arrière :
+  repasser Pages en mode « branche main / racine » sur un commit antérieur).
 
----
-
-## 1. Mettre le site en ligne (GitHub Pages)
-
-1. Créez un dépôt GitHub (public), et poussez tout le contenu de ce dossier
-   à la racine du dépôt.
-2. Dans **Settings → Pages**, choisissez la branche `main` et le dossier
-   `/ (root)`.
-3. Votre site est en ligne sur `https://VOTRE-USER.github.io/VOTRE-DEPOT/`.
-
-À ce stade, le site affiche déjà toutes les données du 26/08/2026 (actions,
-obligations, indices) grâce à `assets/data-seed.js`. Les graphiques
-n'auront qu'un seul point tant que l'étape 2 n'est pas faite.
+Le backend n'a pas changé : robots `scripts/*.py`, workflows `deploy.yml`
+(mise à jour Drive) et `report.yml` (rapport Telegram).
 
 ---
+
+## Backend (robots de données)
 
 ## 2. Activer l'historique réel (Google Drive + robot quotidien)
 
