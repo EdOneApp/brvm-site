@@ -18,7 +18,13 @@ export default function Header() {
     on(); window.addEventListener("scroll", on, { passive: true });
     return () => window.removeEventListener("scroll", on);
   }, []);
-  useEffect(() => { document.body.classList.toggle("nav-open", open); }, [open]);
+  useEffect(() => {
+    document.body.classList.toggle("nav-open", open);
+    // On bloque le défilement sur <html> (et non <body>) pour garder l'en-tête collant en place.
+    document.documentElement.style.overflow = open ? "hidden" : "";
+    const l = (window as unknown as { __lenis?: { stop: () => void; start: () => void } }).__lenis;
+    if (l) { if (open) l.stop(); else l.start(); }
+  }, [open]);
   useEffect(() => { const k = (e: KeyboardEvent) => e.key === "Escape" && setOpen(false); window.addEventListener("keydown", k); return () => window.removeEventListener("keydown", k); }, []);
   const isActive = (href: string) => path === href || (href !== "/" && path.startsWith(href + "/")) || (path === "/detail" && href === "/actions");
 

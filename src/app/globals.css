@@ -618,3 +618,13 @@ html,body{overflow-x:clip;max-width:100%}
 @media (max-width:560px){.rank-line{grid-template-columns:26px minmax(0,1fr) 66px 62px}.grid-4{grid-template-columns:1fr!important}}
 html,body{touch-action:pan-x pan-y;overscroll-behavior-x:none}
 a,button,input,select{touch-action:manipulation}
+/* Menu mobile : le flou de l'en-tête crée un bloc conteneur pour les éléments fixes ;
+   on le retire quand le menu est ouvert pour que le panneau couvre tout l'écran. */
+@media (max-width:1080px){
+  body.nav-open .site-header{backdrop-filter:none;-webkit-backdrop-filter:none;background:var(--ink)}
+  .nav{top:100px;height:calc(100dvh - 100px);bottom:auto;background:var(--ink);padding-bottom:120px;overscroll-behavior:contain}
+  .nav-group.active > button{background:none}
+  .nav-drop a.active{background:rgba(216,179,106,.12);color:var(--kola-2)}
+  body.nav-open .kb{display:none}
+}
+@media (max-width:1080px){body.nav-open{overflow:visible;overflow-x:clip}}
