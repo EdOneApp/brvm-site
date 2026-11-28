@@ -10,7 +10,7 @@ export type Intervenant = { nom: string; pays: string; adresse: string; bp: stri
 export const SGI = (inter as { sgi: Intervenant[] }).sgi;
 export const SGO = (inter as { sgo: Intervenant[] }).sgo;
 export const SECTEURS = ["Services financiers", "Télécommunications", "Consommation de base", "Consommation discrétionnaire", "Industriels", "Énergie", "Services publics"];
-export const SECT_COL: Record<string, string> = { "Services financiers": "#7b6dff", "Télécommunications": "#ff8a3d", "Consommation de base": "#2fdc8f", "Consommation discrétionnaire": "#ffb27a", "Industriels": "#a59cff", "Énergie": "#ff5a74", "Services publics": "#5ad1ff" };
+export const SECT_COL: Record<string, string> = { "Services financiers": "#1fa37a", "Télécommunications": "#d8b36a", "Consommation de base": "#5aa9e6", "Consommation discrétionnaire": "#e08e5b", "Industriels": "#8fa7b8", "Énergie": "#b48cd8", "Services publics": "#4fd1c5" };
 export const SECT_INDEX: Record<string, string> = { "Services financiers": "SECT_SF", "Télécommunications": "SECT_TEL", "Consommation de base": "SECT_CDB", "Consommation discrétionnaire": "SECT_CD", "Industriels": "SECT_IND", "Énergie": "SECT_ENE", "Services publics": "SECT_SP" };
 const IDX: Record<string, string> = { BRVMC: "BRVM Composite", BRVM30: "BRVM 30", BRVMPRESTIGE: "BRVM Prestige", BRVMPRINCIPAL: "BRVM Principal", SECT_CDB: "Consommation de base", SECT_CD: "Consommation discrétionnaire", SECT_ENE: "Énergie", SECT_IND: "Industriels", SECT_SF: "Services financiers", SECT_SP: "Services publics", SECT_TEL: "Télécommunications", TR_COMPOSITE: "Composite Total Return" };
 export const indexName = (code: string, nom?: string) => IDX[code] || (nom || code).replace(/^BRVM\s*[-–]\s*/, "");

@@ -8,7 +8,7 @@ type Pt = { date: string; value: number; volume?: number };
 const PERIODS = [["1M", 22], ["3M", 66], ["6M", 132], ["Tout", 0]] as const;
 const ts = (d: string) => (Date.parse(d + "T00:00:00Z") / 1000) as UTCTimestamp;
 
-export default function PriceChart({ points, color = "#7b6dff", decimals = 0, unit = "FCFA", showMA = true, height = 380 }: { points: Pt[]; color?: string; decimals?: number; unit?: string; showMA?: boolean; height?: number }) {
+export default function PriceChart({ points, color = "#1fa37a", decimals = 0, unit = "FCFA", showMA = true, height = 380 }: { points: Pt[]; color?: string; decimals?: number; unit?: string; showMA?: boolean; height?: number }) {
   const el = useRef<HTMLDivElement>(null);
   const chart = useRef<IChartApi | null>(null);
   const [period, setPeriod] = useState<number>(0);
@@ -20,11 +20,11 @@ export default function PriceChart({ points, color = "#7b6dff", decimals = 0, un
     if (!el.current) return;
     const c = createChart(el.current, {
       height,
-      layout: { background: { type: ColorType.Solid, color: "transparent" }, textColor: "#8a8ea8", fontFamily: "var(--font-geist-mono), monospace", fontSize: 11, attributionLogo: false },
-      grid: { vertLines: { color: "rgba(236,232,255,.04)" }, horzLines: { color: "rgba(236,232,255,.06)" } },
-      rightPriceScale: { borderColor: "rgba(236,232,255,.1)" },
-      timeScale: { borderColor: "rgba(236,232,255,.1)", fixLeftEdge: true, fixRightEdge: true },
-      crosshair: { mode: CrosshairMode.Magnet, vertLine: { color: "rgba(165,156,255,.5)", labelBackgroundColor: "#3d32c9" }, horzLine: { color: "rgba(165,156,255,.4)", labelBackgroundColor: "#3d32c9" } },
+      layout: { background: { type: ColorType.Solid, color: "transparent" }, textColor: "#8c9a93", fontFamily: "var(--font-geist-mono), monospace", fontSize: 11, attributionLogo: false },
+      grid: { vertLines: { color: "rgba(232,240,235,.04)" }, horzLines: { color: "rgba(232,240,235,.06)" } },
+      rightPriceScale: { borderColor: "rgba(232,240,235,.1)" },
+      timeScale: { borderColor: "rgba(232,240,235,.1)", fixLeftEdge: true, fixRightEdge: true },
+      crosshair: { mode: CrosshairMode.Magnet, vertLine: { color: "rgba(92,214,166,.5)", labelBackgroundColor: "#0f6e52" }, horzLine: { color: "rgba(92,214,166,.4)", labelBackgroundColor: "#0f6e52" } },
       localization: { locale: "fr-FR", priceFormatter: (v: number) => fmtNum(v, decimals), dateFormat: "dd MMM yyyy" },
       handleScroll: { vertTouchDrag: false },
     });
@@ -34,13 +34,13 @@ export default function PriceChart({ points, color = "#7b6dff", decimals = 0, un
     if (showMA) {
       const vals = points.map(p => p.value);
       const start = points.length - view.length;
-      if (ma.m20) { const s = sma(vals, 20).slice(start); const l = c.addSeries(LineSeries, { color: "#ffb27a", lineWidth: 1, priceLineVisible: false, lastValueVisible: false, crosshairMarkerVisible: false }); l.setData(view.flatMap((p, i) => (s[i] === null ? [] : [{ time: ts(p.date), value: s[i] as number }]))); }
+      if (ma.m20) { const s = sma(vals, 20).slice(start); const l = c.addSeries(LineSeries, { color: "#f0d49a", lineWidth: 1, priceLineVisible: false, lastValueVisible: false, crosshairMarkerVisible: false }); l.setData(view.flatMap((p, i) => (s[i] === null ? [] : [{ time: ts(p.date), value: s[i] as number }]))); }
       if (ma.m50) { const s = sma(vals, 50).slice(start); const l = c.addSeries(LineSeries, { color: "#5ad1ff", lineWidth: 1, priceLineVisible: false, lastValueVisible: false, crosshairMarkerVisible: false }); l.setData(view.flatMap((p, i) => (s[i] === null ? [] : [{ time: ts(p.date), value: s[i] as number }]))); }
     }
     if (hasVol && ma.vol) {
       const v = c.addSeries(HistogramSeries, { priceScaleId: "vol", priceFormat: { type: "volume" }, lastValueVisible: false, priceLineVisible: false });
       c.priceScale("vol").applyOptions({ scaleMargins: { top: 0.82, bottom: 0 } });
-      v.setData(view.map((p, i) => ({ time: ts(p.date), value: p.volume || 0, color: i && p.value < view[i - 1].value ? "rgba(255,90,116,.45)" : "rgba(47,220,143,.4)" })));
+      v.setData(view.map((p, i) => ({ time: ts(p.date), value: p.volume || 0, color: i && p.value < view[i - 1].value ? "rgba(242,84,91,.45)" : "rgba(61,220,151,.4)" })));
     }
     c.timeScale().fitContent();
     const ro = new ResizeObserver(() => c.applyOptions({ width: el.current!.clientWidth }));
@@ -54,7 +54,7 @@ export default function PriceChart({ points, color = "#7b6dff", decimals = 0, un
         <div className="seg">{PERIODS.map(([l, n]) => <button key={l} className={period === n ? "active" : ""} onClick={() => setPeriod(n)}>{l}</button>)}</div>
         {showMA && (
           <div className="indic-row">
-            <label><input type="checkbox" checked={ma.m20} onChange={e => setMa({ ...ma, m20: e.target.checked })} /> <span style={{ color: "#ffb27a" }}>Moy. 20 séances</span></label>
+            <label><input type="checkbox" checked={ma.m20} onChange={e => setMa({ ...ma, m20: e.target.checked })} /> <span style={{ color: "#f0d49a" }}>Moy. 20 séances</span></label>
             <label><input type="checkbox" checked={ma.m50} onChange={e => setMa({ ...ma, m50: e.target.checked })} /> <span style={{ color: "#5ad1ff" }}>Moy. 50 séances</span></label>
             {hasVol && <label><input type="checkbox" checked={ma.vol} onChange={e => setMa({ ...ma, vol: e.target.checked })} /> Volumes</label>}
           </div>

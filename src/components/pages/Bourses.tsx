@@ -20,7 +20,7 @@ export default function Bourses() {
         <div className="filters"><button className={`chip${!reg ? " active" : ""}`} onClick={() => setReg("")}>Toutes</button>{regions.map(r => <button key={r} className={`chip${reg === r ? " active" : ""}`} onClick={() => setReg(r)}>{r}</button>)}</div>
         <div className="card-grid" style={{ gridTemplateColumns: "repeat(auto-fill,minmax(320px,1fr))" }}>
           {list.map((b, i) => (
-            <Reveal key={b.sigle} delay={Math.min(i, 6) * 0.04} className="card" style={{ height: "100%", borderColor: b.xofa ? "rgba(255,138,61,.45)" : undefined }}>
+            <Reveal key={b.sigle} delay={Math.min(i, 6) * 0.04} className="card" style={{ height: "100%", borderColor: b.xofa ? "rgba(216,179,106,.45)" : undefined }}>
               <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center" }}><span className="code-badge">{b.sigle}</span><span className="k-label">{b.region}</span></div>
               <h3 style={{ marginTop: 12 }}>{b.nom}</h3>
               <p style={{ fontSize: ".88rem" }}>{b.note}</p>

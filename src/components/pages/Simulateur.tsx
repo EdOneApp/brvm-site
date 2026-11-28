@@ -29,7 +29,7 @@ function Retro() {
   const gain = invest ? (now / invest - 1) * 100 : 0;
   const ci = d.indices.BRVMC?.history.filter(p => p.date >= start) || [];
   const idxPerf = ci.length > 1 ? (ci.at(-1)!.cloture / ci[0].cloture - 1) * 100 : null;
-  const lines = [{ name: code, color: "#7b6dff", points: h.map(p => ({ date: p.date, value: qty * p.cours + rest })) }];
+  const lines = [{ name: code, color: "#1fa37a", points: h.map(p => ({ date: p.date, value: qty * p.cours + rest })) }];
   return (
     <div className="sim-grid">
       <div className="card">
@@ -88,11 +88,11 @@ function Epargne() {
         </div>
         <div className="chart-shell" style={{ marginTop: 16 }}>
           <svg viewBox={`0 0 ${W} ${H}`} style={{ width: "100%", display: "block" }} role="img" aria-label="Évolution du capital">
-            <defs><linearGradient id="gk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#ff8a3d" stopOpacity=".35" /><stop offset="1" stopColor="#ff8a3d" stopOpacity="0" /></linearGradient></defs>
-            {[0, .25, .5, .75, 1].map(t => <g key={t}><line x1={pad} x2={W - pad} y1={y(max * t)} y2={y(max * t)} stroke="rgba(236,232,255,.06)" /><text x={pad - 6} y={y(max * t) + 3} textAnchor="end" fill="var(--muted)" style={{ font: "500 9px var(--f-mono)" }}>{fmtNum(max * t / 1e6, 1)} M</text></g>)}
+            <defs><linearGradient id="gk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#d8b36a" stopOpacity=".35" /><stop offset="1" stopColor="#d8b36a" stopOpacity="0" /></linearGradient></defs>
+            {[0, .25, .5, .75, 1].map(t => <g key={t}><line x1={pad} x2={W - pad} y1={y(max * t)} y2={y(max * t)} stroke="rgba(232,240,235,.06)" /><text x={pad - 6} y={y(max * t) + 3} textAnchor="end" fill="var(--muted)" style={{ font: "500 9px var(--f-mono)" }}>{fmtNum(max * t / 1e6, 1)} M</text></g>)}
             <path d={`${path("cap")} L${x(r.n)},${H - pad} L${x(0)},${H - pad} Z`} fill="url(#gk)" />
-            <path d={path("cap")} fill="none" stroke="#ff8a3d" strokeWidth="2.4" />
-            <path d={path("paid")} fill="none" stroke="#7b6dff" strokeWidth="2" strokeDasharray="5 4" />
+            <path d={path("cap")} fill="none" stroke="#d8b36a" strokeWidth="2.4" />
+            <path d={path("paid")} fill="none" stroke="#1fa37a" strokeWidth="2" strokeDasharray="5 4" />
             {r.pts.filter((_, i) => i % Math.ceil(r.n / 10) === 0 || i === r.pts.length - 1).map(p => <text key={p.y} x={x(p.y)} y={H - pad + 16} textAnchor="middle" fill="var(--muted)" style={{ font: "500 9px var(--f-mono)" }}>an {p.y}</text>)}
           </svg>
         </div>

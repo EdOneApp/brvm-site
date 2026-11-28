@@ -10,7 +10,7 @@ export default function Spark({ values, h = 28, color, className = "spark" }: { 
       cv.width = W * dpr; cv.height = H * dpr;
       const ctx = cv.getContext("2d")!; ctx.setTransform(dpr, 0, 0, dpr, 0, 0); ctx.clearRect(0, 0, W, H);
       const min = Math.min(...values), max = Math.max(...values), sp = max - min || 1;
-      const c = color || (values[values.length - 1] >= values[0] ? "#2fdc8f" : "#ff5a74");
+      const c = color || (values[values.length - 1] >= values[0] ? "#3ddc97" : "#f2545b");
       const x = (i: number) => 1 + (i / (values.length - 1)) * (W - 2), y = (v: number) => H - 2 - ((v - min) / sp) * (H - 4);
       ctx.beginPath(); values.forEach((v, i) => (i ? ctx.lineTo(x(i), y(v)) : ctx.moveTo(x(i), y(v))));
       ctx.strokeStyle = c; ctx.lineWidth = 1.6; ctx.lineJoin = "round"; ctx.stroke();

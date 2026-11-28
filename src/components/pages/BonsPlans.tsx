@@ -40,7 +40,7 @@ export default function BonsPlans() {
           <div className="grid-4" style={{ marginTop: 14 }}>
             <div><b style={{ color: "var(--kola-2)" }}>{Math.round((w?.val || 0) * 100)} % · Valorisation</b><p className="dim" style={{ fontSize: ".88rem", marginTop: 6 }}>Un PER proche de 5 obtient 100, un PER de 40 ou plus obtient 0. Sans PER publié, le score est neutre (50).</p></div>
             <div><b style={{ color: "var(--indigo-2)" }}>{Math.round((w?.tend || 0) * 100)} % · Tendance 20 séances</b><p className="dim" style={{ fontSize: ".88rem", marginTop: 6 }}>Variation du cours sur les 20 dernières séances, de -10 % (0) à +10 % (100). Activée dès 10 séances d&apos;historique.</p></div>
-            <div><b style={{ color: "#8f88ff" }}>{Math.round((w?.mom || 0) * 100)} % · Dynamique du jour</b><p className="dim" style={{ fontSize: ".88rem", marginTop: 6 }}>Variation de la dernière séance, de -5 % (0) à +5 % (100). Un signal de très court terme.</p></div>
+            <div><b style={{ color: "#9fd8c0" }}>{Math.round((w?.mom || 0) * 100)} % · Dynamique du jour</b><p className="dim" style={{ fontSize: ".88rem", marginTop: 6 }}>Variation de la dernière séance, de -5 % (0) à +5 % (100). Un signal de très court terme.</p></div>
             <div><b style={{ color: "var(--up)" }}>{Math.round((w?.liq || 0) * 100)} % · Liquidité</b><p className="dim" style={{ fontSize: ".88rem", marginTop: 6 }}>Part moyenne du titre dans la valeur échangée sur 20 séances (8 % ou plus = 100). Un titre liquide s&apos;achète et se revend plus facilement.</p></div>
           </div>
           <div className="legend-dots" style={{ marginTop: 16 }}><span><i style={{ background: "var(--kola)" }} />Valorisation</span><span><i style={{ background: "var(--indigo-2)" }} />Tendance</span><span><i style={{ background: "var(--indigo-deep)" }} />Jour</span><span><i style={{ background: "var(--up)" }} />Liquidité</span></div>
@@ -51,15 +51,15 @@ export default function BonsPlans() {
           <Reveal className="section-head"><div><h2>La carte des opportunités</h2><div className="desc">Valorisation (PER) en abscisse, tendance sur 20 séances en ordonnée, taille selon la liquidité</div></div></Reveal>
           <Reveal className="chart-shell" style={{ overflowX: "auto" }}>
             <svg viewBox={`0 0 ${W} ${H}`} style={{ width: "100%", minWidth: 560, display: "block" }} role="img" aria-label="Nuage de points PER et tendance">
-              <rect x={xs(0)} y={ys(tmax)} width={xs(15) - xs(0)} height={ys(0) - ys(tmax)} fill="rgba(47,220,143,.06)" />
+              <rect x={xs(0)} y={ys(tmax)} width={xs(15) - xs(0)} height={ys(0) - ys(tmax)} fill="rgba(61,220,151,.06)" />
               <text x={xs(0) + 8} y={ys(tmax) + 16} fill="var(--up)" style={{ font: "500 10px var(--f-mono)" }}>PER bas et tendance positive</text>
-              {[0, 10, 20, 30, 40, 50, 60].map(x => <g key={x}><line x1={xs(x)} x2={xs(x)} y1={pad} y2={H - pad} stroke="rgba(236,232,255,.06)" /><text x={xs(x)} y={H - pad + 16} textAnchor="middle" fill="var(--muted)" style={{ font: "500 10px var(--f-mono)" }}>{x}</text></g>)}
-              <line x1={pad} x2={W - pad} y1={ys(0)} y2={ys(0)} stroke="rgba(236,232,255,.2)" strokeDasharray="4 4" />
+              {[0, 10, 20, 30, 40, 50, 60].map(x => <g key={x}><line x1={xs(x)} x2={xs(x)} y1={pad} y2={H - pad} stroke="rgba(232,240,235,.06)" /><text x={xs(x)} y={H - pad + 16} textAnchor="middle" fill="var(--muted)" style={{ font: "500 10px var(--f-mono)" }}>{x}</text></g>)}
+              <line x1={pad} x2={W - pad} y1={ys(0)} y2={ys(0)} stroke="rgba(232,240,235,.2)" strokeDasharray="4 4" />
               {[tmin, 0, tmax].map(t => <text key={t} x={pad - 8} y={ys(t) + 3} textAnchor="end" fill="var(--muted)" style={{ font: "500 10px var(--f-mono)" }}>{fmtNum(t, 0)} %</text>)}
               <text x={W - pad} y={H - 8} textAnchor="end" fill="var(--muted)" style={{ font: "500 10px var(--f-mono)" }}>PER →</text>
               {pts.map(p => (
                 <g key={p.code} onMouseEnter={() => setHover(p.code)} onMouseLeave={() => setHover(null)} onClick={() => (location.href = `/detail?type=action&code=${p.code}`)} style={{ cursor: "pointer" }}>
-                  <circle cx={xs(p.s.per!)} cy={ys(p.s.tendance!)} r={5 + Math.sqrt(p.s.liq) * 4} fill={SECT_COL[p.so?.secteur || ""] || "#8a8ea8"} fillOpacity={hover === p.code ? 0.95 : 0.6} stroke="#07080f" />
+                  <circle cx={xs(p.s.per!)} cy={ys(p.s.tendance!)} r={5 + Math.sqrt(p.s.liq) * 4} fill={SECT_COL[p.so?.secteur || ""] || "#8c9a93"} fillOpacity={hover === p.code ? 0.95 : 0.6} stroke="#06120e" />
                   {(hover === p.code || p.s.score >= scored[4]?.s.score) && <text x={xs(p.s.per!) + 10} y={ys(p.s.tendance!) + 4} fill="var(--text)" style={{ font: "600 11px var(--f-mono)" }}>{p.code}</text>}
                 </g>
               ))}

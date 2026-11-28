@@ -9,7 +9,7 @@ import { perf, volatility, maxDrawdown } from "@/lib/analytics";
 import { computeScore } from "@/lib/score";
 import { societe } from "@/lib/societes";
 
-const COLORS = ["#7b6dff", "#ff8a3d", "#2fdc8f", "#5ad1ff", "#ff5a74", "#ffb27a"];
+const COLORS = ["#1fa37a", "#d8b36a", "#3ddc97", "#5ad1ff", "#f2545b", "#f0d49a"];
 export default function Comparer() {
   const d = useMarket();
   const sp = useSearchParams();
@@ -21,7 +21,7 @@ export default function Comparer() {
   const lines = useMemo(() => {
     if (!d) return [];
     const l = valid.map((c, i) => ({ name: c, color: COLORS[i % COLORS.length], points: d.actions[c].history.map(p => ({ date: p.date, value: p.cours })) }));
-    if (withIndex && d.indices.BRVMC) l.push({ name: "Composite", color: "#8a8ea8", points: d.indices.BRVMC.history.map(p => ({ date: p.date, value: p.cloture })) });
+    if (withIndex && d.indices.BRVMC) l.push({ name: "Composite", color: "#8c9a93", points: d.indices.BRVMC.history.map(p => ({ date: p.date, value: p.cloture })) });
     return l;
   }, [d, valid.join(",")]); // eslint-disable-line react-hooks/exhaustive-deps
   const all = d ? Object.keys(d.actions).sort() : [];

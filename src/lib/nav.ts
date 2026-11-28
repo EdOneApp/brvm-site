@@ -15,6 +15,8 @@ export const NAV: { label: string; items: NavItem[] }[] = [
   ]},
   { label: "Apprendre", items: [
     { href: "/debuter", label: "Débuter en bourse", desc: "Le guide pas à pas" },
+    { href: "/guides/actions", label: "Comprendre les actions", desc: "Dividendes, PER, risques" },
+    { href: "/guides/obligations", label: "Comprendre les obligations", desc: "Coupons, échéances, risques" },
     { href: "/brvm", label: "La BRVM", desc: "Fonctionnement, acteurs, chiffres" },
     { href: "/histoire", label: "Histoire de la BRVM", desc: "De la BVA de 1976 à aujourd'hui" },
     { href: "/ordres", label: "Les ordres de bourse", desc: "Types, validité, exécution" },
@@ -22,5 +24,6 @@ export const NAV: { label: string; items: NavItem[] }[] = [
     { href: "/sgi", label: "SGI et SGO", desc: "L'annuaire complet, avec contacts" },
     { href: "/bourses-africaines", label: "Bourses africaines", desc: "Les autres places du continent" },
     { href: "/lexique", label: "Lexique", desc: "Plus de 120 termes expliqués" },
+    { href: "/faq", label: "Questions fréquentes", desc: "Les réponses essentielles" },
   ]},
 ];

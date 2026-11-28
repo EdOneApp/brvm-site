@@ -31,7 +31,7 @@ export default function Indices() {
         </section>
         <section className="section">
           <Reveal className="section-head"><div><h2>Les secteurs face à face</h2><div className="desc">Base 100 au début de l&apos;historique collecté</div></div></Reveal>
-          <Reveal className="chart-shell"><MultiLine lines={sect.map(s => ({ name: indexName(s.code), color: SECT_COL[indexName(s.code)] || "#8a8ea8", points: s.history.map(p => ({ date: p.date, value: p.cloture })) }))} /></Reveal>
+          <Reveal className="chart-shell"><MultiLine lines={sect.map(s => ({ name: indexName(s.code), color: SECT_COL[indexName(s.code)] || "#8c9a93", points: s.history.map(p => ({ date: p.date, value: p.cloture })) }))} /></Reveal>
         </section>
         <section className="section">
           <Reveal className="section-head"><div><h2>Indices sectoriels</h2><div className="desc">Classés par variation de la séance</div></div></Reveal>

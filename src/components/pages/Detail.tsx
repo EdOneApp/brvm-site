@@ -49,7 +49,7 @@ export default function Detail() {
         </div>
         <Freshness market={d.market} />
         {s.splits?.map(x => <Banner key={x.date}>Le {fmtDate(x.date)}, le cours a été {x.factor < 1 ? `divisé par environ ${fmtNum(1 / x.factor, 0)}` : `multiplié par environ ${fmtNum(x.factor, 0)}`} sans variation équivalente publiée : il s&apos;agit très probablement d&apos;une opération sur titre (fractionnement ou regroupement d&apos;actions). Les cours antérieurs sont ajustés sur le graphique et dans les calculs pour rester comparables.</Banner>)}
-        <Reveal><PriceChart points={h.map(p => ({ date: p.date, value: p.cours, volume: p.volValeur }))} color="#7b6dff" /></Reveal>
+        <Reveal><PriceChart points={h.map(p => ({ date: p.date, value: p.cours, volume: p.volValeur }))} color="#1fa37a" /></Reveal>
         <section className="section" style={{ paddingTop: 28 }}><Perf h={h as never} field="cours" /></section>
 
         <div className="grid-2">
@@ -132,7 +132,7 @@ export default function Detail() {
           <div className="detail-price"><div className="px">{fmtNum(l.cours, 2)}</div><div className="muted" style={{ marginTop: 8 }}>Cours pied de coupon, séance du {fmtDate(l.date)}</div></div>
         </div>
         <Freshness market={d.market} />
-        <PriceChart points={h.map(p => ({ date: p.date, value: p.cours }))} color="#ff8a3d" decimals={2} showMA={false} />
+        <PriceChart points={h.map(p => ({ date: p.date, value: p.cours }))} color="#d8b36a" decimals={2} showMA={false} />
         <section className="section" style={{ paddingTop: 28 }}>
           <div className="metric-grid">
             <Metric l="Coupon nominal" g="Coupon" v={cp ? cp.replace(".", ",") + " %" : "n/d"} />
@@ -160,7 +160,7 @@ export default function Detail() {
           <div className="detail-price"><div className="px">{fmtNum(l.cloture, 2)}</div><div className={`tag ${tagClass(l.variation)}`} style={{ marginTop: 8 }}>{arrow(l.variation)} {fmtPct(l.variation)} · {fmtDate(l.date)}</div></div>
         </div>
         <Freshness market={d.market} />
-        <PriceChart points={h.map(p => ({ date: p.date, value: p.cloture }))} color="#2fdc8f" decimals={2} unit="points" />
+        <PriceChart points={h.map(p => ({ date: p.date, value: p.cloture }))} color="#3ddc97" decimals={2} unit="points" />
         <section className="section" style={{ paddingTop: 28 }}><Perf h={h as never} field="cloture" /></section>
         <div className="metric-grid">
           <Metric l="Clôture précédente" v={fmtNum(l.cloturePrec, 2)} />

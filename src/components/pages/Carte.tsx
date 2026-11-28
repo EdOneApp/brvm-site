@@ -16,7 +16,7 @@ export default function Carte() {
   const bySect = SECTEURS.map(s => ({ s, cap: acts.filter(a => a.so?.secteur === s).reduce((t, a) => t + (a.l.capGlob || 0), 0), n: acts.filter(a => a.so?.secteur === s).length }));
   const totalCap = bySect.reduce((t, x) => t + x.cap, 0);
   const byPays: Record<string, number> = {}; acts.forEach(a => { const p = a.so?.pays || "?"; byPays[p] = (byPays[p] || 0) + (a.l.capGlob || 0); });
-  const paysCol = ["#ff8a3d", "#7b6dff", "#2fdc8f", "#ffb27a", "#a59cff", "#5ad1ff", "#ff5a74"];
+  const paysCol = ["#d8b36a", "#1fa37a", "#3ddc97", "#f0d49a", "#5cd6a6", "#5ad1ff", "#f2545b"];
   const pays = Object.entries(byPays).sort((a, b) => b[1] - a[1]);
   const top10 = acts.slice().sort((a, b) => (b.l.capGlob || 0) - (a.l.capGlob || 0)).slice(0, 10);
   const top10share = top10.reduce((t, a) => t + (a.l.capGlob || 0), 0) / (totalCap || 1) * 100;

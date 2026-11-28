@@ -6,6 +6,7 @@ export default function Footer() {
   return (
     <footer className="site-footer">
       <div className="wrap">
+        <p className="foot-big">Investir, <em>c&apos;est</em><br />comprendre d&apos;abord.</p>
         <div className="foot-grid">
           <div>
             <Link href="/" className="brand" style={{ marginBottom: 14 }}><Mark id="f" /><div>Xofa</div></Link>
@@ -19,6 +20,10 @@ export default function Footer() {
           Cours différés, issus des pages publiques de brvm.org et historisés automatiquement. Xofa fournit des informations générales et des calculs indicatifs : rien sur ce site n&apos;est un conseil en investissement personnalisé. Les performances passées ne préjugent pas des performances futures. Avant toute décision, adressez-vous à une SGI agréée par l&apos;AMF-UMOA.
           <br /><br />
           <Link href="/politique-confidentialite">Politique de confidentialité</Link> · <Link href="/conditions-utilisation">Conditions d&apos;utilisation</Link> · <Link href="/sources">Sources et méthode</Link> · Xofa n&apos;est pas affilié à la BRVM.
+        </div>
+        <div className="credit-line">
+          <span>© {new Date().getFullYear()} Xofa · Données publiques de la BRVM</span>
+          <a className="me" href="https://guedegbe.com" target="_blank" rel="noopener" data-cursor="Portfolio">Réalisé par <b>Daniel Guedegbe</b> ↗</a>
         </div>
       </div>
     </footer>

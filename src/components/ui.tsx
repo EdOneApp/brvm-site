@@ -2,6 +2,7 @@
 import { motion } from "framer-motion";
 import type { ReactNode, CSSProperties } from "react";
 import { daysSince, fmtDate } from "@/lib/format";
+import { MaskTitle } from "@/components/fx/Fx";
 import type { Market } from "@/lib/market";
 
 export function Reveal({ children, delay = 0, className, style, as = "div" }: { children: ReactNode; delay?: number; className?: string; style?: CSSProperties; as?: "div" | "section" | "li" }) {
@@ -17,7 +18,7 @@ export function PageHero({ eyebrow, title, lead, children }: { eyebrow: string; 
   return (
     <section className="page-hero">
       <Reveal><span className="eyebrow">{eyebrow}</span></Reveal>
-      <Reveal delay={0.06}><h1>{title}</h1></Reveal>
+      {typeof title === "string" ? <MaskTitle as="h1" text={title} play delay={0.1} /> : <Reveal delay={0.06}><h1>{title}</h1></Reveal>}
       {lead && <Reveal delay={0.12}><p className="lead">{lead}</p></Reveal>}
       {children && <Reveal delay={0.18}>{children}</Reveal>}
     </section>

@@ -13,9 +13,9 @@ export default function MultiLine({ lines, height = 380, rebase = true, decimals
     if (!el.current || !lines.length) return;
     const c = createChart(el.current, {
       height,
-      layout: { background: { type: ColorType.Solid, color: "transparent" }, textColor: "#8a8ea8", fontFamily: "var(--font-geist-mono), monospace", fontSize: 11, attributionLogo: false },
-      grid: { vertLines: { color: "rgba(236,232,255,.04)" }, horzLines: { color: "rgba(236,232,255,.06)" } },
-      rightPriceScale: { borderColor: "rgba(236,232,255,.1)" }, timeScale: { borderColor: "rgba(236,232,255,.1)", fixLeftEdge: true, fixRightEdge: true },
+      layout: { background: { type: ColorType.Solid, color: "transparent" }, textColor: "#8c9a93", fontFamily: "var(--font-geist-mono), monospace", fontSize: 11, attributionLogo: false },
+      grid: { vertLines: { color: "rgba(232,240,235,.04)" }, horzLines: { color: "rgba(232,240,235,.06)" } },
+      rightPriceScale: { borderColor: "rgba(232,240,235,.1)" }, timeScale: { borderColor: "rgba(232,240,235,.1)", fixLeftEdge: true, fixRightEdge: true },
       localization: { locale: "fr-FR", priceFormatter: (v: number) => fmtNum(v, decimals), dateFormat: "dd MMM yyyy" },
       handleScroll: { vertTouchDrag: false },
     });

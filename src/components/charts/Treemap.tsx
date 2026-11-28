@@ -7,9 +7,9 @@ import { fmtPct } from "@/lib/format";
 export type Leaf = { code: string; nom: string; sect: string; cap: number; v: number };
 const colorFor = (v: number) => {
   const a = Math.min(1, Math.abs(v) / 5);
-  if (v > 0) return `rgba(47,220,143,${0.18 + a * 0.62})`;
-  if (v < 0) return `rgba(255,90,116,${0.18 + a * 0.62})`;
-  return "rgba(123,109,255,.22)";
+  if (v > 0) return `rgba(61,220,151,${0.18 + a * 0.62})`;
+  if (v < 0) return `rgba(242,84,91,${0.18 + a * 0.62})`;
+  return "rgba(31,163,122,.22)";
 };
 
 export default function Treemap({ leaves, height = 560 }: { leaves: Leaf[]; height?: number }) {

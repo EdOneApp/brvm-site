@@ -34,11 +34,11 @@ export default function Obligations() {
       {d && (
         <div className="grid-2" style={{ marginBottom: 26 }}>
           <Reveal className="card" style={{ display: "flex", gap: 24, alignItems: "center", flexWrap: "wrap" }}>
-            <Donut size={170} label={String(rows.length)} sub="LIGNES" slices={[{ label: "État", value: counts.etat, color: "#ff8a3d" }, { label: "Titrisation", value: counts.titrisation, color: "#7b6dff" }, { label: "Institution", value: counts.institution, color: "#8a8ea8" }]} />
+            <Donut size={170} label={String(rows.length)} sub="LIGNES" slices={[{ label: "État", value: counts.etat, color: "#d8b36a" }, { label: "Titrisation", value: counts.titrisation, color: "#1fa37a" }, { label: "Institution", value: counts.institution, color: "#8c9a93" }]} />
             <div className="donut-legend" style={{ flex: 1, minWidth: 180 }}>
-              <div><i style={{ background: "#ff8a3d" }} />États / Trésors publics<span className="v">{counts.etat}</span></div>
-              <div><i style={{ background: "#7b6dff" }} />Titrisations (FCTC)<span className="v">{counts.titrisation}</span></div>
-              <div><i style={{ background: "#8a8ea8" }} />Institutions et privés<span className="v">{counts.institution}</span></div>
+              <div><i style={{ background: "#d8b36a" }} />États / Trésors publics<span className="v">{counts.etat}</span></div>
+              <div><i style={{ background: "#1fa37a" }} />Titrisations (FCTC)<span className="v">{counts.titrisation}</span></div>
+              <div><i style={{ background: "#8c9a93" }} />Institutions et privés<span className="v">{counts.institution}</span></div>
               {avg !== null && <div style={{ marginTop: 8 }}>Coupon moyen affiché<span className="v">{fmtNum(avg, 2)} %</span></div>}
             </div>
           </Reveal>
