@@ -610,3 +610,11 @@ body::before{background:radial-gradient(1000px 700px at 90% -10%,rgba(31,163,122
 @media (max-width:640px){.credit-line{padding-right:70px}}
 .parallax::after,.media-band img+.credit::before{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(160deg,rgba(15,110,82,.45),rgba(216,179,106,.25));mix-blend-mode:color}
 .photo img,.media-band img,.media-band video{filter:saturate(.85) contrast(1.05)}
+/* Mobile : pas de débordement horizontal */
+html,body{overflow-x:clip;max-width:100%}
+.grid-2>*,.grid-3>*,.grid-4>*,.split>*,.layout-side>*{min-width:0}
+.rank-line{grid-template-columns:34px minmax(0,1fr) 90px 80px 76px}
+@media (max-width:900px){.grid-2,.grid-3{grid-template-columns:1fr!important}}
+@media (max-width:560px){.rank-line{grid-template-columns:26px minmax(0,1fr) 66px 62px}.grid-4{grid-template-columns:1fr!important}}
+html,body{touch-action:pan-x pan-y;overscroll-behavior-x:none}
+a,button,input,select{touch-action:manipulation}

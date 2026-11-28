@@ -6,6 +6,13 @@ import Lenis from "lenis";
 export default function SmoothScroll() {
   const path = usePathname();
   useEffect(() => {
+    // iOS ignore user-scalable=no : on bloque aussi le pincement.
+    const noZoom = (e: Event) => e.preventDefault();
+    document.addEventListener("gesturestart", noZoom);
+    document.addEventListener("gesturechange", noZoom);
+    return () => { document.removeEventListener("gesturestart", noZoom); document.removeEventListener("gesturechange", noZoom); };
+  }, []);
+  useEffect(() => {
     if (matchMedia("(prefers-reduced-motion: reduce)").matches || matchMedia("(pointer: coarse)").matches) return;
     const lenis = new Lenis({ duration: 1.05, smoothWheel: true });
     let id = 0;

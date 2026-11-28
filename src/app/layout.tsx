@@ -20,7 +20,7 @@ export const metadata: Metadata = {
   openGraph: { title: "Xofa · La bourse de l'UEMOA, lisible par tous", description: "Actions, obligations, indices de la BRVM, bons plans, simulateur et guide pour investir.", images: ["/brand/og.jpg"], type: "website", locale: "fr_FR" },
   icons: { icon: "/brand/favicon.svg" },
 };
-export const viewport: Viewport = { themeColor: "#06120e", width: "device-width", initialScale: 1 };
+export const viewport: Viewport = { themeColor: "#06120e", width: "device-width", initialScale: 1, maximumScale: 1, userScalable: false, viewportFit: "cover" };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
